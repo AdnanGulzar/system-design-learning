@@ -1,0 +1,45 @@
+# System Design Learning
+
+My notes on system design, written in plain language. For every option, the question is the same: **what is it, when would I use it, and what does it cost?**
+
+## Notes
+
+Read them in order, or jump to the topic you need.
+
+| # | Topic | Covers | Worked example |
+|---|---|---|---|
+| 1 | [Communication](01-communication.md) | HTTP, REST, GraphQL, gRPC, real-time updates, handling failures | Placing an order |
+| 2 | [Caching](02-caching.md) | Cache layers, strategies, eviction, invalidation | A product page |
+| 3 | [Databases and storage](03-databases.md) | Database types, indexes, transactions, replication, sharding | An online shop |
+| 4 | [Messaging and async processing](04-messaging.md) | Queues, streams, ordering, retries, outbox, sagas | Video upload |
+| 5 | [Distributed systems](05-distributed-systems.md) | Time, consistency, CAP, Raft, locks, consistent hashing | A job scheduler |
+| 6 | [Architecture styles and patterns](06-architecture-patterns.md) | Monoliths, microservices, DDD, CQRS, resilience, migration | A food delivery app |
+| 7 | [Scalability and reliability](07-scalability-reliability.md) | Load balancing, autoscaling, rate limiting, disaster recovery | Concert ticket sale |
+
+## How each note is organised
+
+- The main ideas, with diagrams
+- **Trade-offs:** what each choice gives you and what it costs
+- **Challenges:** what goes wrong and how to handle it
+- A worked example
+- A "choosing quickly" table
+- Questions to check yourself, with hidden answers
+
+## How to study with these
+
+1. Read one note and redraw its main diagram from memory.
+2. Answer the questions at the end before opening the answers.
+3. Try the worked example yourself, then compare your choices.
+4. Explain each choice in one sentence: the choice, the reason and the cost.
+
+## Coming next
+
+- Deployment, DevOps and infrastructure
+- Cloud services
+- Observability
+- Security
+- Practice problems
+
+## About these notes
+
+These are learning notes, written with help from AI. They may contain mistakes, so check important details against official documentation. Corrections are welcome: please open an issue.
