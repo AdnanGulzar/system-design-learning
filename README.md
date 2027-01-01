@@ -46,4 +46,4 @@ Notes 1 to 12 follow the same structure:
 
 ## About these notes
 
-These are learning notes, written with help from AI. They may contain mistakes, so check important details against official documentation. Corrections are welcome: please open an issue.
+These are learning notes. They may contain mistakes, so check important details against official documentation. Corrections are welcome: please open an issue.
