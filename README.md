@@ -8,6 +8,7 @@ Read them in order, or jump to the topic you need.
 
 | # | Topic | Covers | Worked example |
 |---|---|---|---|
+| 0 | [Important terms](00-important-terms.md) | A plain-language glossary of software and system terms | Reference only |
 | 1 | [Communication](01-communication.md) | HTTP, REST, GraphQL, gRPC, real-time updates, handling failures | Placing an order |
 | 2 | [Caching](02-caching.md) | Cache layers, strategies, eviction, invalidation | A product page |
 | 3 | [Databases and storage](03-databases.md) | Database types, indexes, transactions, replication, sharding | An online shop |
@@ -17,6 +18,8 @@ Read them in order, or jump to the topic you need.
 | 7 | [Scalability and reliability](07-scalability-reliability.md) | Load balancing, autoscaling, rate limiting, disaster recovery | Concert ticket sale |
 
 ## How each note is organised
+
+Notes 1 to 7 follow the same structure:
 
 - The main ideas, with diagrams
 - **Trade-offs:** what each choice gives you and what it costs
