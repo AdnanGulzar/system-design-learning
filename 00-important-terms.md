@@ -289,6 +289,8 @@ More: [Architecture styles and patterns](06-architecture-patterns.md)
 | Flaky test | Sometimes passes and sometimes fails | |
 | TDD | Writing the test before the code | |
 
+More: [Testing](12-testing.md)
+
 ## 13. Deployment and infrastructure
 
 | Term | Meaning | Example or note |
@@ -309,6 +311,8 @@ More: [Architecture styles and patterns](06-architecture-patterns.md)
 | Region / availability zone | A geographic area / a separate site within it | |
 | IaaS / PaaS / SaaS | Rent machines / rent a platform / rent finished software | |
 
+More: [Deployment and DevOps](10-deployment-devops.md)
+
 ## 14. Monitoring and operations
 
 | Term | Meaning | Example or note |
@@ -326,6 +330,8 @@ More: [Architecture styles and patterns](06-architecture-patterns.md)
 | Root cause | The underlying reason for a problem | There is often more than one |
 | Postmortem | A review after an incident | Best without blame |
 | Toil | Repeated manual work that could be automated | |
+
+More: [Observability](09-observability.md)
 
 ## 15. Security
 
@@ -349,6 +355,8 @@ More: [Architecture styles and patterns](06-architecture-patterns.md)
 | DDoS | Flooding a service from many machines | |
 | Vulnerability / exploit | A weakness / a way of using it | |
 | Personal data (PII) | Information that can identify a person | Protected by laws such as GDPR |
+
+More: [Security](08-security.md)
 
 ## 16. Planning and design
 

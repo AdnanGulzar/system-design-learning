@@ -16,10 +16,15 @@ Read them in order, or jump to the topic you need.
 | 5 | [Distributed systems](05-distributed-systems.md) | Time, consistency, CAP, Raft, locks, consistent hashing | A job scheduler |
 | 6 | [Architecture styles and patterns](06-architecture-patterns.md) | Monoliths, microservices, DDD, CQRS, resilience, migration | A food delivery app |
 | 7 | [Scalability and reliability](07-scalability-reliability.md) | Load balancing, autoscaling, rate limiting, disaster recovery | Concert ticket sale |
+| 8 | [Security](08-security.md) | Login, permissions, encryption, secrets, common attacks | A patient portal |
+| 9 | [Observability](09-observability.md) | Logs, metrics, traces, SLOs, alerts, incidents | Slow checkout |
+| 10 | [Deployment and DevOps](10-deployment-devops.md) | CI/CD, containers, Kubernetes, canaries, feature flags | Releasing a new checkout |
+| 11 | [Cloud and AWS](11-cloud-aws.md) | Regions, networking, compute, storage, IAM, cost | A photo sharing app |
+| 12 | [Testing](12-testing.md) | Test types, contract tests, load tests, fault injection | A payment service |
 
 ## How each note is organised
 
-Notes 1 to 7 follow the same structure:
+Notes 1 to 12 follow the same structure:
 
 - The main ideas, with diagrams
 - **Trade-offs:** what each choice gives you and what it costs
@@ -37,11 +42,7 @@ Notes 1 to 7 follow the same structure:
 
 ## Coming next
 
-- Deployment, DevOps and infrastructure
-- Cloud services
-- Observability
-- Security
-- Practice problems
+- Practice problems, such as a URL shortener, a news feed and a chat app
 
 ## About these notes
 
